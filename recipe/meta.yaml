@@ -3,7 +3,7 @@
 
 package:
   name: r-autostats
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 93b39b700954c7994eab1d39ce7d560199a36ee0d979368ac93c73f9068c0cd2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
